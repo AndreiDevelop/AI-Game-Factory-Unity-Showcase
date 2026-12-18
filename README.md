@@ -4,9 +4,21 @@
 
 Describe what the player should be able to do in your game. From one Codex chat, a coordinator assigns the work to specialist agents. You can inspect the resulting Git commit and see what passed, what failed and what still needs a playtest.
 
-**16 agents · 27 skills · Multiple Unity projects · Optional Notion tracking**
+**14 agents · 42 skills · Multiple Unity projects · Optional Notion tracking**
 
 [🚀 Scenarios](#seven-core-scenarios) · [🗺️ How it works](#how-it-works) · [🎮 Unity example](#a-nighttime-farm-in-unity) · [💬 Example prompts](#example-prompts) · [📋 Notion](#notion-tracking) · **[Get pricing and access](#pricing-and-access)**
+
+## Current capabilities and roadmap
+
+| Area | What works today | What still needs to be connected |
+|---|---|---|
+| **Coordination** | The Game Director tracks tickets, manages questions, checks results and hands off work. | Select one of the [seven scenarios](#seven-core-scenarios) and switch between them as the project evolves. |
+| **Research** | Research compares similar games and proposes a hypothesis to test. Marketing analyzes social media posts. | Give the game designer two separate reports, one from Research and one from Marketing. |
+| **Concept** | The team brainstorms ideas, develops a concept and writes a game design document (GDD) and a plan. Estimates are available on request. | Hand off the design documents together with the criteria for evaluating the market test. |
+| **Production** | Specialists handle programming, art, audio, DevOps and QA. Independent reviewers flag work that needs revision. | Have one Production Director coordinate the team and schedule repeat tests after release. |
+| **Publishing** | The Publisher prepares materials for CrazyGames, Playgama, itch.io and Y8. DevOps prepares the build. | Submit the game, track platform review, verify the public build and publish updates. |
+| **Marketing** | The team studies examples, drafts posts, creates shot lists and produces and reviews videos. | Maintain a content calendar, publish regularly, record streams and collect audience feedback. |
+| **Analytics** | The Factory recommends metrics to track and platforms to target. | Have an Analytics Director collect data by game version and report the findings to guide the decision on a Steam release. |
 
 ![Five Unity views of a nighttime farm, from the initial layout request to the local QA findings](docs/images/farm-workflow.gif)
 
@@ -16,7 +28,7 @@ Describe what the player should be able to do in your game. From one Codex chat,
 
 Tell the Factory where you are in development and what you want to achieve. Pick the prompt closest to your situation.
 
-| # | Scenario | Your prompt | What you get |
+| # | Scenario | Your prompt | Target outcome |
 |---|---|---|---|
 | 01 | **Market Research** | “What kind of game is worth building right now?” | A shortlist of promising game ideas backed by market research |
 | 02 | **New Game** | “Let’s make a new game.” | A game developed from the initial concept through a first test of player demand |
@@ -28,9 +40,9 @@ Tell the Factory where you are in development and what you want to achieve. Pick
 
 ## How it works
 
-The Game Director coordinates five teams and brings in the specialists each scenario needs.
+The diagram shows the planned structure of the five teams. The [roadmap](#current-capabilities-and-roadmap) shows which parts already work.
 
-![The Game Director coordinates Game Design, Production, Marketing, Publishing and Analytics. Each team lists its responsibilities.](docs/images/game-director.png)
+![Planned teams under the Game Director include Game Design, Production, Marketing, Publishing and Analytics. Each team lists its responsibilities.](docs/images/game-director.png)
 
 ### From idea to playtest
 
