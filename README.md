@@ -6,13 +6,33 @@ Describe what the player should be able to do in your game. From one Codex chat,
 
 **16 agents · 27 skills · Multiple Unity projects · Optional Notion tracking**
 
-[🗺️ How it works](#how-it-works) · [🎮 Unity example](#a-nighttime-farm-in-unity) · [💬 Example prompts](#example-prompts) · [📋 Notion](#notion-tracking) · **[Get pricing and access](#pricing-and-access)**
+[🚀 Scenarios](#seven-core-scenarios) · [🗺️ How it works](#how-it-works) · [🎮 Unity example](#a-nighttime-farm-in-unity) · [💬 Example prompts](#example-prompts) · [📋 Notion](#notion-tracking) · **[Get pricing and access](#pricing-and-access)**
 
 ![Five Unity views of a nighttime farm, from the initial layout request to the local QA findings](docs/images/farm-workflow.gif)
 
 *20 seconds of annotated Unity screenshots from a farm prototype. [See what QA checked](#a-nighttime-farm-in-unity).*
 
+## Seven core scenarios
+
+Tell the Factory where you are in development and what you want to achieve. Pick the prompt closest to your situation.
+
+| # | Scenario | Your prompt | What you get |
+|---|---|---|---|
+| 01 | **Market Research** | “What kind of game is worth building right now?” | A shortlist of promising game ideas backed by market research |
+| 02 | **New Game** | “Let’s make a new game.” | A game developed from the initial concept through a first test of player demand |
+| 03 | **Idea Validation** | “I have a game idea. Is it worth pursuing?” | An assessment of the idea’s strengths and risks, plus a refined concept |
+| 04 | **Rapid Prototype** | “I have a concept. Let’s prototype it.” | A playable prototype of the core gameplay loop |
+| 05 | **Existing Game** | “Let’s keep working on my existing game.” | A review of the current build and the next round of improvements |
+| 06 | **Steam Production** | “Let’s get my game ready for Steam.” | A commercial build prepared for release on Steam |
+| 07 | **Live Operations** | “My game is live. Let’s keep it growing.” | Game updates, promotional campaigns and analysis of player behavior |
+
 ## How it works
+
+The Game Director coordinates five teams and brings in the specialists each scenario needs.
+
+![The Game Director coordinates Game Design, Production, Marketing, Publishing and Analytics. Each team lists its responsibilities.](docs/images/game-director.png)
+
+### From idea to playtest
 
 **Your idea → approved plan → Unity changes → review and QA → your playtest**
 
